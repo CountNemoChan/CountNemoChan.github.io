@@ -28,7 +28,7 @@ export const publications = [
     featured: true,
     description: "Unified driving scene representation via joint denoising of 3D Gaussians and boxes.",
     authors: "Li-Heng Chen, Haokai Pang, Chengye Su, Jiarun Liu, Qifeng Chen, Ziqian Ni, Jianxin Huang, Shi-Sheng Huang, Hongbo Fu, Sheng Yang",
-    venue: "arXiv · 2026",
+    venue: "AAAI · 2027",
     image: usrDrive,
     links: [{ label: "arXiv", url: "https://arxiv.org/abs/2608.19036" }],
   },
